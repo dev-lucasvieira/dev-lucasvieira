@@ -99,8 +99,12 @@ Projeto de rede social para desenvolvedores, criado como laboratório de aprendi
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=dev-lucasvieira&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E58B&icon_color=00E58B&text_color=C9D1D9&include_all_commits=true" alt="Estatísticas do GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-lucasvieira&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E58B&text_color=C9D1D9" alt="Linguagens mais utilizadas" />
+<a href="https://github.com/dev-lucasvieira"><img src="https://img.shields.io/badge/GitHub-Acompanhe%20meu%20trabalho-00E58B?style=for-the-badge&logo=github&logoColor=07110D&labelColor=0D1117" alt="Acompanhe meu trabalho no GitHub" /></a>
+<img src="https://img.shields.io/github/followers/dev-lucasvieira?label=Seguidores&style=for-the-badge&color=00E58B&labelColor=0D1117&logo=github" alt="Seguidores no GitHub" />
+
+<br/><br/>
+
+**Projetos públicos, estudos e evolução contínua — tudo reunido por aqui.**
 
 </div>
 
