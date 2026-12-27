@@ -1,85 +1,120 @@
-<h1 align="center">Olá! 👋 Eu sou o Lucas Vieira</h1>
+<div align="center">
 
-<p align="center">
-💻 Desenvolvedor Web em formação <br>
-🚀 Em transição de carreira para a área de Tecnologia
-</p>
+<img src="./assets/profile-banner.svg" alt="Lucas Vieira — Web Developer" width="100%" />
 
-<p align="center">
-  <a href="https://instagram.com/Lucas_.Vieira" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-  </a>
+<br/>
 
-</p>
+<a href="https://dev-lucasvieira.com"><img src="https://img.shields.io/badge/PORTFOLIO-00E58B?style=for-the-badge&logo=vercel&logoColor=07110D" /></a>
+<a href="https://www.linkedin.com/in/dev-lucasvieira/"><img src="https://img.shields.io/badge/LINKEDIN-111820?style=for-the-badge&logo=linkedin&logoColor=00E58B" /></a>
+<a href="https://instagram.com/Lucas_.Vieira"><img src="https://img.shields.io/badge/INSTAGRAM-111820?style=for-the-badge&logo=instagram&logoColor=00E58B" /></a>
+
+</div>
 
 ---
 
-## 📊 Estatísticas do GitHub
+## 01 — Sobre mim
 
-<p align="center">
+Olá! Sou **Lucas Vieira**, estudante de **Análise e Desenvolvimento de Sistemas** e desenvolvedor web em formação.
 
-![lkzOld Stats](https://ghstats.dev/api/card?username=dev-lucasvieira&theme=dracula)
+Gosto de transformar ideias em projetos reais, explorar tecnologias e entender como cada parte de uma aplicação funciona — do visual à lógica.
 
-</p>
+- 📍 Pernambuco, Brasil
+- 🎓 Análise e Desenvolvimento de Sistemas
+- 💻 Foco em desenvolvimento web e construção de aplicações
+- 🌱 Evoluindo continuamente em JavaScript, React, Node.js e bancos de dados
+- 🎯 Objetivo: construir soluções úteis, acessíveis e bem estruturadas
 
----
+## 02 — Tecnologias
 
-## 🚀 Tecnologias
+<div align="center">
 
-<p align="center">
+**Conhecimentos e ferramentas em estudo**
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,mysql,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, React, Node.js, MySQL, Git, GitHub e VS Code" />
 
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+</div>
 
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+## 03 — Projetos em destaque
 
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
+### 🧭 [Trilha PMPE](https://github.com/dev-lucasvieira/Trilha-PMPE)
 
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+Plataforma independente para organizar a preparação para o concurso de Soldado da PMPE.
 
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+- Trilha de estudos e acompanhamento de progresso
+- Questões, simulados, resumos e caderno de erros
+- Experiência responsiva e suporte offline
+- Supabase opcional para conta e sincronização
 
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
+**[Acessar aplicação ↗](https://trilha-pmpe.vercel.app)**
 
-</p>
+</td>
+<td width="50%" valign="top">
 
----
+### 🌐 [Portfólio](https://github.com/dev-lucasvieira/portfolio)
 
-## 📌 Projetos
+Meu espaço na web para apresentar minha trajetória, estudos e projetos.
+
+- Interface responsiva com tema escuro
+- Animações e interações com JavaScript
+- Apresentação de projetos e conhecimentos
+
+**[Visitar portfólio ↗](https://dev-lucasvieira.com)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 [ROTA Bot](https://github.com/dev-lucasvieira/bot-rota)
+
+Bot para Discord voltado à organização e gestão de efetivo em comunidades de GTA Roleplay.
+
+- Fluxo de registro e entrevistas
+- Gestão de cargos e hierarquia
+- Promoções, advertências e histórico
+- Painel de estatísticas
+
+</td>
+<td width="50%" valign="top">
 
 ### 💬 DevConnect
 
-> Rede social para desenvolvedores criada para praticar HTML, CSS e JavaScript.
+Projeto de rede social para desenvolvedores, criado como laboratório de aprendizado e evolução prática.
 
-🚧 **Em desenvolvimento**
+- Experimentos com interface e experiência do usuário
+- Organização de funcionalidades sociais
+- Evolução gradual da aplicação
 
-Funcionalidades planejadas:
+<sub>Projeto em desenvolvimento.</sub>
 
-- 👤 Perfil de usuário
-- 📰 Feed de publicações
-- ❤️ Curtidas
-- 💬 Comentários
-- 🌙 Modo escuro
-- 📱 Responsividade
-- 🔐 Login e Cadastro
-- ⚡ Back-end futuramente
+</td>
+</tr>
+</table>
 
----
+## 04 — GitHub em números
 
-## 👨‍💻 Sobre mim
+<div align="center">
 
-- 🎓 Estudando Desenvolvimento Web.
-- 💼 Em transição de carreira para a área de Tecnologia.
-- 🚀 Construindo projetos para meu portfólio.
-- 🎮 Apaixonado por programação, tecnologia e jogos eletrônicos.
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=dev-lucasvieira&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E58B&icon_color=00E58B&text_color=C9D1D9&include_all_commits=true" alt="Estatísticas do GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-lucasvieira&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E58B&text_color=C9D1D9" alt="Linguagens mais utilizadas" />
 
----
+</div>
 
-<p align="center">
+## 05 — Vamos nos conectar?
 
-⭐ Obrigado por visitar meu perfil!
+Estou sempre aberto a trocar conhecimentos, conversar sobre tecnologia e conhecer novas oportunidades.
 
-</p>
+<div align="center">
+
+<a href="https://www.linkedin.com/in/dev-lucasvieira/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-00E58B?style=for-the-badge&logo=linkedin&logoColor=07110D" /></a>
+<a href="https://dev-lucasvieira.com"><img src="https://img.shields.io/badge/Website-Acessar-202A33?style=for-the-badge&logo=googlechrome&logoColor=00E58B" /></a>
+
+<br/><br/>
+
+<sub><i>"A melhor maneira de aprender é construir."</i></sub>
+
+</div>
